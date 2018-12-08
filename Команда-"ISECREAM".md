@@ -9,10 +9,13 @@
 [3. Леушина Вероника](https://github.com/wiki-isecream/icecream/wiki/Леушина-Вероника)
 
 [4. Малыгин Даниил](https://github.com/wiki-isecream/icecream/wiki/Малыгин-Даниил)
+
 [5. Губкина Мария](https://github.com/isecream1/icecream/wiki/Губкина-Мария)
 
 Кураторы команды: 
+
 Никонова Наталья Сергеевна
+
 Блинова Татьяна Владимировна
 
 
