@@ -1,13 +1,12 @@
 Команда КОГПОАУ "Кировского технологического колледжа пищевой промышленности"
 "ISECREAM":
 
-
 ![](http://www.kpp.kirov.ru/kolledg.jpg)
-1.[Колотов Андрей](https://github.com/isecream1/icecream/wiki/Колотов-Андрей)
-2. Пестова Милана
-3. Леушина Вероника
-4. Малыгин Даниил
-[Губкина Мария](https://github.com/isecream1/icecream/wiki/Губкина-Мария)
+[1. Колотов Андрей](https://github.com/isecream1/icecream/wiki/Колотов-Андрей)
+[2. Пестова Милана](https://github.com/wiki-isecream/icecream/wiki/Пестова-Милана)
+[3. Леушина Вероника](https://github.com/wiki-isecream/icecream/wiki/Леушина-Вероника)
+[4. Малыгин Даниил](https://github.com/wiki-isecream/icecream/wiki/Малыгин-Даниил)
+[5. Губкина Мария](https://github.com/isecream1/icecream/wiki/Губкина-Мария)
 
 Кураторы команды: 
 Никонова Наталья Сергеевна
