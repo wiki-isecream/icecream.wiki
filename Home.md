@@ -1,6 +1,9 @@
 Команда КОГПОАУ "Кировского технологического колледжа пищевой промышленности"
 "ISECREAM":
-[Колотов Андрей](https://github.com/isecream1/icecream/wiki/Колотов-Андрей)
+
+
+![](http://www.kpp.kirov.ru/kolledg.jpg)
+1.[Колотов Андрей](https://github.com/isecream1/icecream/wiki/Колотов-Андрей)
 2. Пестова Милана
 3. Леушина Вероника
 4. Малыгин Даниил
