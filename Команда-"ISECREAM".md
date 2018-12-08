@@ -2,6 +2,7 @@
 "ISECREAM":
 
 ![](http://www.kpp.kirov.ru/kolledg.jpg)
+
 [1. Колотов Андрей](https://github.com/isecream1/icecream/wiki/Колотов-Андрей)
 
 [2. Пестова Милана](https://github.com/wiki-isecream/icecream/wiki/Пестова-Милана)
