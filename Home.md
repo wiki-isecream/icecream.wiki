@@ -16,7 +16,7 @@
 
 Кураторы команды: 
 
-Никонова Наталья Сергеевна
+[Никонова Наталья Сергеевна](https://github.com/wiki-isecream/icecream/wiki/%D0%9A%D1%83%D1%80%D0%B0%D1%82%D0%BE%D1%80%D1%8B)
 
-Блинова Татьяна Владимировна
+[Блинова Татьяна Владимировна](https://github.com/wiki-isecream/icecream/wiki/%D0%9A%D1%83%D1%80%D0%B0%D1%82%D0%BE%D1%80%D1%8B)
 
