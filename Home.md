@@ -6,7 +6,7 @@
 
 [1. Колотов Андрей](https://github.com/isecream1/icecream/wiki/Колотов-Андрей)
 
-[2. Пестова Милана](https://github.com/wiki-isecream/icecream/wiki/Пестова-Милана)
+[2. Пестова Мелана](https://github.com/wiki-isecream/icecream/wiki/Пестова-Мелана)
 
 [3. Леушина Вероника](https://github.com/wiki-isecream/icecream/wiki/Леушина-Вероника)
 
